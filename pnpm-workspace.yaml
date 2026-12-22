@@ -61,3 +61,4 @@ minimumReleaseAgeExclude:
   - vite
   - vite-plus
   - vitest
+trustLockfile: true
